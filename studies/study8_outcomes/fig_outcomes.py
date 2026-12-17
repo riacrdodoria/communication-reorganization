@@ -2,6 +2,7 @@
 Panel A-C: the direct adaptive-function proxy (reorg_event_rate) against all three outcomes - all null.
 Panel D: the single strongest UNADJUSTED correlate (baseline_entropy vs issue resolution) - flagged as
 not surviving BH-FDR, shown for transparency/future-work, not as a finding."""
+import os
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -15,7 +16,7 @@ plt.rcParams.update({
     "figure.dpi": 150, "savefig.dpi": 600, "axes.spines.top": False, "axes.spines.right": False,
     "pdf.fonttype": 42, "svg.fonttype": "none"})
 
-BASE = "/Users/ricardodoria/lsh-work/study8_outcomes"
+BASE = os.path.expanduser("~/lsh-work/study8_outcomes")
 D = pd.read_csv(f"{BASE}/data/analysis_panel.csv")
 
 def stars(q):

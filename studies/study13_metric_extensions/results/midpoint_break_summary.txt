@@ -1,0 +1,80 @@
+MIDPOINT TRANSITION TEST (step beyond a linear trend; residual permutation, 2000 draws)
+Planned break after meeting 10 (calendar midpoint, 13 Jan 2025; followed by the longest gap in the series).
+
+[pooled] GLOBAL mean F across 24 measures: at k=10 0.76 (p=0.713); best k=9 (sup p=0.457); mean F by k: 4:0.83 5:1.56 6:0.90 7:1.17 8:0.76 9:1.82 10:0.76 11:0.73 12:1.19 13:1.30
+   floor & roles fac_word_share                       step@10 +0.99 SD  p=0.081 q=0.85 | best k=9  supF p=0.021 q=0.26
+   content       sem_shift                            step@10 +0.98 SD  p=0.150 q=0.85 | best k=9  supF p=0.369 q=0.80
+   floor & roles member_gini                          step@10 +0.95 SD  p=0.178 q=0.85 | best k=12 supF p=0.458 q=0.80
+   content       novelty                              step@10 +0.86 SD  p=0.193 q=0.85 | best k=10 supF p=0.797 q=0.87
+   outcomes      rating_mean                          step@10 -0.84 SD  p=0.226 q=0.85 | best k=5  supF p=0.204 q=0.80
+   language      question                             step@10 +0.80 SD  p=0.235 q=0.85 | best k=9  supF p=0.411 q=0.80
+   outcomes      n_issues_raised                      step@10 -0.69 SD  p=0.306 q=0.85 | best k=8  supF p=0.684 q=0.87
+   events        event_depth                          step@10 -0.67 SD  p=0.353 q=0.85 | best k=13 supF p=0.877 q=0.91
+   events        events_anticipate_agenda             step@10 +0.55 SD  p=0.393 q=0.85 | best k=8  supF p=0.739 q=0.87
+   outcomes      issue_resolution_rate_same_meeting   step@10 +0.49 SD  p=0.408 q=0.85 | best k=13 supF p=0.144 q=0.80
+   outcomes      todo_completion_rate                 step@10 -0.60 SD  p=0.421 q=0.85 | best k=7  supF p=0.128 q=0.80
+   content       topic_mixing                         step@10 +0.51 SD  p=0.474 q=0.85 | best k=9  supF p=0.705 q=0.87
+   events        event_rate                           step@10 -0.48 SD  p=0.487 q=0.85 | best k=13 supF p=0.022 q=0.26
+   floor & roles centralization                       step@10 +0.37 SD  p=0.498 q=0.85 | best k=4  supF p=0.256 q=0.80
+   content       new_lemmas_per_h                     step@10 -0.33 SD  p=0.584 q=0.93 | best k=7  supF p=0.288 q=0.80
+   turn-taking   entropy                              step@10 -0.29 SD  p=0.668 q=0.96 | best k=9  supF p=0.324 q=0.80
+   language      collective                           step@10 +0.15 SD  p=0.809 q=0.96 | best k=6  supF p=0.196 q=0.80
+   turn-taking   active                               step@10 +0.09 SD  p=0.867 q=0.96 | best k=7  supF p=0.523 q=0.80
+   language      sentiment                            step@10 +0.10 SD  p=0.878 q=0.96 | best k=11 supF p=0.798 q=0.87
+   turn-taking   F1                                   step@10 -0.09 SD  p=0.880 q=0.96 | best k=12 supF p=0.520 q=0.80
+   turn-taking   switch                               step@10 -0.09 SD  p=0.880 q=0.96 | best k=5  supF p=0.534 q=0.80
+   turn-taking   det                                  step@10 -0.05 SD  p=0.938 q=0.96 | best k=5  supF p=0.490 q=0.80
+   content       return_earlier                       step@10 +0.04 SD  p=0.946 q=0.96 | best k=12 supF p=0.944 q=0.94
+   turn-taking   F2                                   step@10 -0.03 SD  p=0.957 q=0.96 | best k=5  supF p=0.713 q=0.87
+
+[A] GLOBAL mean F across 24 measures: at k=10 1.48 (p=0.215); best k=9 (sup p=0.226); mean F by k: 4:1.00 5:1.51 6:0.95 7:0.57 8:0.68 9:2.50 10:1.48 11:0.75 12:1.02 13:0.92
+   content       sem_shift                            step@10 +2.04 SD  p=0.034 q=0.43 | best k=10 supF p=0.231 q=0.85
+   outcomes      rating_mean                          step@10 -1.73 SD  p=0.052 q=0.43 | best k=10 supF p=0.410 q=0.85
+   content       novelty                              step@10 +1.69 SD  p=0.068 q=0.43 | best k=13 supF p=0.259 q=0.85
+   events        events_anticipate_agenda             step@10 +1.78 SD  p=0.072 q=0.43 | best k=10 supF p=0.452 q=0.85
+   outcomes      todo_completion_rate                 step@10 -1.56 SD  p=0.118 q=0.54 | best k=4  supF p=0.105 q=0.84
+   events        event_depth                          step@10 -1.45 SD  p=0.134 q=0.54 | best k=9  supF p=0.218 q=0.85
+   turn-taking   entropy                              step@10 -1.42 SD  p=0.164 q=0.56 | best k=9  supF p=0.093 q=0.84
+   floor & roles member_gini                          step@10 +1.28 SD  p=0.195 q=0.58 | best k=12 supF p=0.618 q=0.89
+   floor & roles fac_word_share                       step@10 +1.22 SD  p=0.236 q=0.61 | best k=4  supF p=0.294 q=0.85
+   language      question                             step@10 +1.14 SD  p=0.267 q=0.61 | best k=9  supF p=0.693 q=0.89
+   turn-taking   switch                               step@10 -1.01 SD  p=0.305 q=0.61 | best k=9  supF p=0.462 q=0.85
+   floor & roles centralization                       step@10 +1.00 SD  p=0.305 q=0.61 | best k=12 supF p=0.038 q=0.84
+   outcomes      issue_resolution_rate_same_meeting   step@10 +0.88 SD  p=0.362 q=0.65 | best k=13 supF p=0.325 q=0.85
+   content       return_earlier                       step@10 -0.86 SD  p=0.378 q=0.65 | best k=8  supF p=0.848 q=0.92
+   turn-taking   F2                                   step@10 -0.62 SD  p=0.501 q=0.76 | best k=5  supF p=0.304 q=0.85
+   turn-taking   F1                                   step@10 +0.61 SD  p=0.530 q=0.76 | best k=9  supF p=0.692 q=0.89
+   outcomes      n_issues_raised                      step@10 -0.61 SD  p=0.536 q=0.76 | best k=9  supF p=0.737 q=0.89
+   turn-taking   det                                  step@10 +0.52 SD  p=0.613 q=0.81 | best k=9  supF p=0.532 q=0.89
+   events        event_rate                           step@10 +0.48 SD  p=0.639 q=0.81 | best k=8  supF p=0.781 q=0.89
+   content       new_lemmas_per_h                     step@10 -0.28 SD  p=0.767 q=0.90 | best k=6  supF p=0.757 q=0.89
+   content       topic_mixing                         step@10 +0.28 SD  p=0.785 q=0.90 | best k=9  supF p=0.951 q=0.95
+   language      sentiment                            step@10 -0.16 SD  p=0.851 q=0.91 | best k=6  supF p=0.609 q=0.89
+   language      collective                           step@10 -0.14 SD  p=0.874 q=0.91 | best k=6  supF p=0.884 q=0.92
+   turn-taking   active                               step@10 -0.04 SD  p=0.949 q=0.95 | best k=5  supF p=0.435 q=0.85
+
+[B] GLOBAL mean F across 24 measures: at k=10 0.35 (p=0.993); best k=7 (sup p=0.444); mean F by k: 4:0.65 5:0.90 6:1.05 7:2.11 8:1.07 9:0.99 10:0.35 11:0.78 12:1.48 13:1.64
+   events        event_rate                           step@10 -1.33 SD  p=0.191 q=0.97 | best k=13 supF p=0.016 q=0.38
+   floor & roles fac_word_share                       step@10 +0.84 SD  p=0.242 q=0.97 | best k=9  supF p=0.134 q=0.81
+   content       topic_mixing                         step@10 +0.86 SD  p=0.391 q=0.97 | best k=13 supF p=0.505 q=0.90
+   outcomes      n_issues_raised                      step@10 -0.78 SD  p=0.472 q=0.97 | best k=12 supF p=0.072 q=0.71
+   content       return_earlier                       step@10 +0.63 SD  p=0.488 q=0.97 | best k=6  supF p=0.860 q=0.90
+   turn-taking   entropy                              step@10 +0.68 SD  p=0.500 q=0.97 | best k=5  supF p=0.844 q=0.90
+   events        events_anticipate_agenda             step@10 -0.58 SD  p=0.507 q=0.97 | best k=11 supF p=0.898 q=0.90
+   turn-taking   F1                                   step@10 -0.56 SD  p=0.534 q=0.97 | best k=7  supF p=0.573 q=0.90
+   language      question                             step@10 +0.57 SD  p=0.552 q=0.97 | best k=5  supF p=0.624 q=0.90
+   floor & roles member_gini                          step@10 +0.48 SD  p=0.614 q=0.97 | best k=8  supF p=0.799 q=0.90
+   language      collective                           step@10 +0.41 SD  p=0.660 q=0.97 | best k=6  supF p=0.391 q=0.90
+   content       new_lemmas_per_h                     step@10 -0.39 SD  p=0.662 q=0.97 | best k=7  supF p=0.635 q=0.90
+   outcomes      issue_resolution_rate_same_meeting   step@10 +0.38 SD  p=0.696 q=0.97 | best k=4  supF p=0.467 q=0.90
+   turn-taking   F2                                   step@10 +0.29 SD  p=0.754 q=0.97 | best k=7  supF p=0.491 q=0.90
+   language      sentiment                            step@10 +0.32 SD  p=0.774 q=0.97 | best k=11 supF p=0.788 q=0.90
+   turn-taking   det                                  step@10 -0.29 SD  p=0.788 q=0.97 | best k=7  supF p=0.786 q=0.90
+   turn-taking   switch                               step@10 +0.26 SD  p=0.797 q=0.97 | best k=7  supF p=0.708 q=0.90
+   outcomes      todo_completion_rate                 step@10 +0.32 SD  p=0.797 q=0.97 | best k=7  supF p=0.202 q=0.90
+   content       sem_shift                            step@10 +0.21 SD  p=0.817 q=0.97 | best k=12 supF p=0.828 q=0.90
+   turn-taking   active                               step@10 +0.20 SD  p=0.819 q=0.97 | best k=7  supF p=0.089 q=0.71
+   content       novelty                              step@10 -0.22 SD  p=0.845 q=0.97 | best k=9  supF p=0.497 q=0.90
+   events        event_depth                          step@10 -0.08 SD  p=0.940 q=0.99 | best k=8  supF p=0.878 q=0.90
+   floor & roles centralization                       step@10 -0.06 SD  p=0.947 q=0.99 | best k=7  supF p=0.342 q=0.90
+   outcomes      rating_mean                          step@10 -0.01 SD  p=0.991 q=0.99 | best k=5  supF p=0.482 q=0.90

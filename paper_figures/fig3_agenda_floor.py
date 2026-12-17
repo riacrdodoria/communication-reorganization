@@ -1,9 +1,9 @@
 """Figure 3 — Reorganization, the agenda and the floor (Paper 1, Study 3).
 A: reorganization event rate around agenda-stage onsets (15-s bins; relative to the meeting event rate), real events vs
-   surrogate events (same detection rule on run-shuffled series; 95 % band).
+   rhythm-matched pseudo-events (turn onsets at the same local turn rate; 100 sets; 95 % band).
 B: floor state at agenda-stage onsets and at entropy level shifts (observed / circular-shift expectation).
 C: events per 5-min block by within-meeting centralization of the turn network (quintiles; mean +/- SE), per team.
-D: the agenda effects in each team (observed / surrogate events; filled = beyond all 20 surrogate sets)."""
+D: the agenda effects in each team (observed / rhythm-matched pseudo-events; filled = two-sided p < .05)."""
 import os, sys, json, numpy as np, pandas as pd, matplotlib.pyplot as plt
 import paper_style as ps
 ps.setup(); L = os.path.expanduser("~/lsh-work"); R = f"{L}/study13_metric_extensions/results"; sys.path.insert(0, f"{L}/study13_metric_extensions/src"); import common as CM
@@ -21,9 +21,8 @@ def curve(evsets):
         rate = ev.size / T
         for a in ag: num += np.histogram(ev - a, BINS)[0]; den += rate * 15 * np.array([(a + x) >= 0 and (a + y) <= T for x, y in zip(BINS[:-1], BINS[1:])])
     return num / np.maximum(den, 1e-9)
-o = curve({m: EV[EV.mid == m].event_onset_s.to_numpy() for m in CM.meetings()}); s = np.array([curve({m: SUR[m][k] for m in CM.meetings()}) for k in range(20)])
-lo, hi = np.percentile(s, [2.5, 97.5], 0); x = BINS[:-1] + 7.5
-axA.fill_between(x, lo, hi, step="mid", color="#d9dee4", label="surrogate events, 95 %")
+FA = pd.read_csv(f"{R}/rhythm_fig3A.csv"); o = FA.observed.to_numpy(); lo, hi = FA.lo.to_numpy(), FA.hi.to_numpy(); x = BINS[:-1] + 7.5
+axA.fill_between(x, lo, hi, step="mid", color="#d9dee4", label="rhythm-matched null, 95 %")
 axA.bar(x, o, width=12, color=[BLUE if v > h else "#9fb6d6" for v, h in zip(o, hi)], zorder=3, label="real events")
 axA.axhline(1, color=MUTED, ls=":", lw=.7); axA.axvline(0, color=INK, lw=.7, ls="--"); axA.set_xticks([-120, -60, 0, 60, 120]); axA.tick_params(labelsize=5.8)
 axA.set_xlabel("seconds from the start of an agenda stage", fontsize=6.4); axA.set_ylabel("event rate / meeting rate", fontsize=6.4); axA.legend(fontsize=5.4, frameon=False, loc="upper right")
@@ -52,13 +51,13 @@ axC.set_xticks(range(5)); axC.set_xticklabels(["least", "", "", "", "most"], fon
 axC.set_ylabel("events per 5 min", fontsize=6.4); axC.tick_params(axis="y", labelsize=5.8); axC.legend(fontsize=5.4, frameon=False, loc="lower left")
 axC.set_title("C. Centralized talk reorganizes less", loc="left", fontsize=8.4, fontweight="bold", color=ps.COORD)
 # D
-H = [("Events anticipate the next agenda stage (15-60 s)", "event 15-60 s before\nthe next stage"), ("Events coincide with agenda transitions", "event within ±30 s\nof a stage onset")]
+DN = pd.read_csv(f"{R}/evnull_density_stats_by_team.csv").set_index(["team", "stat"])
+H = [("agenda_anticip", "event 15-60 s before\nthe next stage"), ("agenda_coinc", "event within ±30 s\nof a stage onset")]
 for i, (h, lab) in enumerate(H):
-    r = RP.loc[h]
     for t, off in [("A", -.12), ("B", .12)]:
-        v, p = r[t], r[f"{t}_p"]; axD.scatter(v, i + off, s=26, color=TEAM[t] if p < .05 else "white", edgecolor=TEAM[t], lw=1, zorder=3, label=f"Team {t}" if i == 0 else None)
-axD.axvline(1, color=MUTED, ls=":", lw=.7); axD.set_yticks(range(len(H))); axD.set_yticklabels([l for _, l in H], fontsize=6.0); axD.set_xlim(.8, 2); axD.set_ylim(-.6, 1.6)
-axD.set_xlabel("real / surrogate events", fontsize=6.4); axD.tick_params(axis="x", labelsize=5.8); axD.legend(fontsize=5.4, frameon=False, loc="lower right"); axD.grid(axis="y", visible=False)
+        v, p = DN.loc[(t, h), "ratio_rhythm"], DN.loc[(t, h), "p_rhythm"]; axD.scatter(v, i + off, s=26, color=TEAM[t] if p < .05 else "white", edgecolor=TEAM[t], lw=1, zorder=3, label=f"Team {t}" if i == 0 else None)
+axD.axvline(1, color=MUTED, ls=":", lw=.7); axD.set_yticks(range(len(H))); axD.set_yticklabels([l for _, l in H], fontsize=6.0); axD.set_xlim(.7, 1.8); axD.set_ylim(-.6, 1.6)
+axD.set_xlabel("real / rhythm-matched pseudo-events", fontsize=6.4); axD.tick_params(axis="x", labelsize=5.8); axD.legend(fontsize=5.4, frameon=False, loc="lower right"); axD.grid(axis="y", visible=False)
 axD.set_title("D. In each team", loc="left", fontsize=8.4, fontweight="bold", color=ps.COORD)
 for ext in ("png", "pdf"): fig.savefig(f"{os.path.dirname(__file__)}/fig3_agenda_floor.{ext}", bbox_inches="tight", facecolor="white", dpi=600 if ext == "png" else None)
 print("ok", np.round(o, 2))

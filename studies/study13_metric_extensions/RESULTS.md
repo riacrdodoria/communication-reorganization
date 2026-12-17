@@ -176,7 +176,7 @@ point show the same direction (+0.18, −0.15), so the content signature belongs
 ## 13. Divisions of meeting time (`partitions.py`; 34 meetings, 1,000 circular shifts)
 | Division | Boundaries | Per hour | Median segment |
 |---|---|---|---|
-| Agenda (Pulso / L10 stage) | 165 | 3.2 | 6.4 min |
+| Agenda (L10 stage) | 165 | 3.2 | 6.4 min |
 | Topic episode | 936 | 17.9 | 2.6 min |
 | Reorganization event | 913 | 17.5 | 1.8 min |
 | Entropy level shift (PELT) | 1,318 | 25.4 | 1.8 min |
@@ -588,3 +588,47 @@ break after meeting 10 (calendar midpoint, also followed by the longest gap betw
 - No single measure survives correction (all q >= .26).
 - Best break: meeting 9 in Team A, meeting 7 in Team B, neither beyond chance (sup p = .23 and .44).
 - Reading: weekly change is a gradual drift, not a punctuated transition at the midpoint.
+
+## 20. Rhythm-matched null (2026-11-04; `density_null/`)
+
+For each real event, a pseudo-event is a turn onset drawn from the same within-meeting decile of local turn rate (turn onsets in
+the surrounding 60 s); 100 sets, two-sided p = 2 min(b + 1)/(N + 1), smallest attainable .02. Ratios are observed over null.
+
+| Statistic | Observed | / surrogate events | / turn onsets (p) | / rhythm-matched (p) | Team A (p) | Team B (p) |
+|---|---|---|---|---|---|---|
+| Event within ±30 s of a stage onset | 0.079 | 1.43 | 1.25 (0.16) | 1.18 (0.20) | 0.91 (0.85) | 1.41 (0.04) |
+| Event 15-60 s before the next stage | 0.067 | 1.60 | 1.47 (0.02) | 1.43 (0.04) | 1.50 (0.08) | 1.38 (0.12) |
+| Event within ±30 s of an LLM topic boundary | 0.243 | 1.45 | 1.20 (0.02) | 1.13 (0.12) | 1.11 (0.38) | 1.14 (0.12) |
+| Members' questions in the 45 s after onset | 0.964 | 1.44 | 1.25 (0.02) | 1.21 (0.02) | 1.26 (0.02) | 1.18 (0.02) |
+| Duration of the opening turn (s) | 9.381 | 0.85 | 1.39 (0.02) | 1.43 (0.02) | 1.50 (0.02) | 1.39 (0.02) |
+| Opening turn is a question | 0.320 | 0.87 | 1.13 (0.02) | 1.13 (0.02) | 1.20 (0.04) | 1.08 (0.30) |
+| Initiated by the facilitator | 0.344 | 1.03 | 0.98 (0.71) | 0.98 (0.79) | 1.03 (0.65) | 0.96 (0.46) |
+| Initiated by the least-talkative member | 0.150 | 1.06 | 1.15 (0.08) | 1.13 (0.10) | 1.18 (0.20) | 1.07 (0.44) |
+| Event within ±30 s of an extended floor turn | 0.373 | 0.78 | 0.94 (0.08) | 1.00 (1.00) | 0.93 (0.22) | 1.08 (0.24) |
+
+Why the surrogate null is not enough: share of anchors with a real event within ±30 s.
+
+| Anchor | Share | / surrogate events |
+|---|---|---|
+| random utterance | 0.365 | 1.37 |
+| random clock time | 0.264 | 0.99 |
+| surrogate event | 0.265 | 1.00 |
+| turn-onset pseudo-event | 0.382 | 1.44 |
+| rhythm-matched pseudo-event | 0.416 | 1.57 |
+
+Content signature, real minus null in within-meeting z. With 50 sets (`evnull_density_signature.csv`): topic mixing +.07 at onset
+(p = .08) and +.08 at 30 s (p = .04), return to earlier subjects +.01 (p = .86), semantic shift +.05 (p = .12). With 100 sets
+(`rhythm_signature.csv`, the data of Figure 4B) the differences are the same and p = .06, .02, .79 and .10. The small pooled
+excess of topic mixing after onset is not significant in either team alone (`evnull_density_signature_by_team.csv`). Decision lexicons in the 60 s after events, over the
+rhythm-matched null: agreement 1.32 (p = 0.04); commitment 1.06 (p = 0.73); deadline 1.03 (p = 0.77).
+
+## 21. Replication under pure Last-Speaker-Holds (2026-11-03; `lshpure_*.py`)
+
+The headline statistics recomputed on the series in which the last speaker holds the floor until the next onset (981 events
+against 913). Side-by-side table with per-team values: `results_lshpure/table_S1.md`. The event-anchored rows of that table use
+surrogate events, not the rhythm-matched null of section 20, because its purpose is to compare representations under one null.
+The direction is the same in every scope for excursion frequency, the relocation of the fixed point, agenda anticipation, members'
+questions, centralization, and review against IDS. It differs in at least one scope for excursion size (not beyond the null under
+either), the opening turn being a question, the two initiator shares, event pairing, the %DET-variance rise before isolated events,
+the (null) weekly trend of the event rate, and the (null) midpoint step of %DET. The only reported effect that is lost is the
+alternation of %DET between consecutive meetings (lag-1 rho -.02, p = .90, against -.40, p = .03).

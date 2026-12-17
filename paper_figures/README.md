@@ -116,3 +116,6 @@ event timing and silence, session means, a whole session, the 34 meetings), `fig
 of every headline: `studies/study13_metric_extensions/replication_by_team.py`. The per-second archival series behind
 Figure 1E are not shipped.
 
+
+**2026-11-04.** `fig3_agenda_floor` (panels A and D), `fig4_event_signature` (A and B) and `fig_emotion_decision` (B and D) now
+compare real events with rhythm-matched pseudo-events (`studies/study13_metric_extensions/density_null/`) instead of surrogate events.

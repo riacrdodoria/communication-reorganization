@@ -177,4 +177,16 @@ only as a bound.
   %DET (lag-1 rho -.45, p = .013) and entropy (-.43, p = .020). The persistence of facilitator share, centralization and
   collective pronouns (rho +.29 to +.31) does not (p = .08 to .12), because the permutation null of a 17-meeting series
   is centred below zero (about -.06); it is reported as a tendency. Figure 5 now prints p = .013.
-
+- **2026-11-04 (rhythm-matched null).** Surrogate events are the right null for how many events there are and how they
+  cluster, but not for what happens around an event: run-shuffled series do not keep the density of turn exchange. A random
+  utterance onset has a real event within 30 s 1.37 times as often as a surrogate event does; a random clock time, 0.99
+  times (`results/rhythm_density_check.csv`). Event-anchored statistics are now compared with **rhythm-matched
+  pseudo-events**: for each real event, a turn onset drawn from the same within-meeting decile of local turn rate (turn
+  onsets in the surrounding 60 s), 100 sets, two-sided p (Study 13, `density_null/`, `RESULTS.md` section 20). Kept, with smaller
+  effects: events anticipate the next agenda stage (1.43, p = .04) and are followed by members' questions (1.21, p = .02, in
+  both teams). Restricted: coincidence with stage onsets (Team B only; pooled 1.18, p = .20). Withdrawn: content
+  recombination at events (topic mixing +.07, return to earlier subjects +.01), events opening with a statement (the opening
+  turn is slightly more often a question, 1.13), and the avoidance of extended floor turns (1.00).
+- **2026-11-04 (pure-LSH replication).** Every headline statistic was recomputed under pure Last-Speaker-Holds (981 events
+  against 913; Study 13, `lshpure_*.py`, `results_lshpure/table_S1.md`). The main exception is the alternation of %DET between
+  consecutive meetings, which is absent under pure LSH (lag-1 rho -.02 against -.40).

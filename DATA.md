@@ -18,6 +18,10 @@ One CSV per meeting, named `<meeting_id>_gorman.csv`. Columns:
 - `det_g` — percent determinism, L_min = 8 (0–100)
 - `rmse_g` — nonlinear-prediction RMSE on the %DET series
 
+### `data/metrics_gorman_l8_lshpure/` — the same series under pure Last-Speaker-Holds (34 files)
+Same columns and parameters, computed from the series in which the last speaker holds the floor until the next onset.
+Used only for the robustness replication (`studies/study13_metric_extensions/lshpure_replication.py`).
+
 ### `data/codebooks/`, `data/codebooks2/` — taxonomy counts per 90 s window
 JSON per meeting: `{meeting_id, window_s, windows: [{t, <category>: count, ...}]}`. `codebooks/` holds the
 act4teams-SHORT and ISO 24617-2 categories; `codebooks2/` holds the CACS, IAM, Mercer, and Bales

@@ -1,0 +1,159 @@
+section,headline,substrate,scope,value,p,unit,null,ref
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),LSH-WD,pooled,0.41533489560420705,,BC,threshold .555,0.555
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),LSH-WD,A,0.38819905149833955,,BC,threshold .555,0.555
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),LSH-WD,B,0.44097412833466004,,BC,threshold .555,0.555
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,LSH-WD,pooled,1.179531275396575,0.13432835820895522,"observed 14.8 vs null 12.6 [8.8, 16.3]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,LSH-WD,pooled,1.8846153846153846,0.004975124378109453,"observed 49 vs null 26.0 [18, 35]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),LSH-WD,pooled,0.953709859653337,0.004975124378109453,observed 17.4 vs null 18.3,run-order shuffle (200),1.0
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,LSH-WD,A,1.1944772361024176,0.14925373134328357,"observed 14.7 vs null 12.3 [8.0, 16.8]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,LSH-WD,A,1.906412478336222,0.004975124378109453,"observed 33 vs null 17.3 [11, 25]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),LSH-WD,A,0.9391055230068475,0.004975124378109453,observed 17.2 vs null 18.3,run-order shuffle (200),1.0
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,LSH-WD,B,1.2236447115415716,0.23,"observed 15.6 vs null 12.7 [5.0, 20.1]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,LSH-WD,B,1.8411967779056388,0.009950248756218905,"observed 16 vs null 8.7 [4, 14]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),LSH-WD,B,0.96836480274563,0.004975124378109453,observed 17.7 vs null 18.2,run-order shuffle (200),1.0
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),LSH-WD,pooled,0.044213557339844965,0.0003984919749200344,eta2 0.097 vs null 0.053,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),LSH-WD,pooled,0.02613240418118467,,15 of 574 segments,run-order shuffle (100 per segment),0.05
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),LSH-WD,A,0.03216164505770518,0.0149993896484375,eta2 0.086 vs null 0.054,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),LSH-WD,A,0.017857142857142856,,5 of 280 segments,run-order shuffle (100 per segment),0.05
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),LSH-WD,B,0.05626546962198477,0.0149993896484375,eta2 0.108 vs null 0.052,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),LSH-WD,B,0.034013605442176874,,10 of 294 segments,run-order shuffle (100 per segment),0.05
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),pure LSH,pooled,0.4619893041025142,,BC,threshold .555,0.555
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),pure LSH,A,0.4418048251044463,,BC,threshold .555,0.555
+S2,Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal),pure LSH,B,0.48208240420865006,,BC,threshold .555,0.555
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,pure LSH,pooled,1.0017954424368158,0.5174129353233831,"observed 20.0 vs null 20.0 [13.5, 26.2]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,pure LSH,pooled,2.935874323976307,0.004975124378109453,"observed 57 vs null 19.4 [11, 27]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),pure LSH,pooled,0.8922281593027718,0.004975124378109453,observed 24.7 vs null 27.6,run-order shuffle (200),1.0
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,pure LSH,A,1.062691392332794,0.35323383084577115,"observed 20.9 vs null 19.7 [13.4, 26.7]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,pure LSH,A,2.6274632467938694,0.004975124378109453,"observed 42 vs null 16.0 [8, 23]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),pure LSH,A,0.8773227576216419,0.004975124378109453,observed 24.5 vs null 27.9,run-order shuffle (200),1.0
+S2,Excursion size (SD of pre-to-post entropy change) / run-order shuffle,pure LSH,B,0.7621834742167793,0.6727272727272727,"observed 14.8 vs null 19.4 [2.9, 40.6]",run-order shuffle (200),1.0
+S2,Excursion frequency / run-order shuffle,pure LSH,B,4.373177842565598,0.004975124378109453,"observed 15 vs null 3.4 [0, 8]",run-order shuffle (200),1.0
+S2,SD of the entropy series / run-order shuffle (regulation between excursions),pure LSH,B,0.9074575562229842,0.004975124378109453,observed 24.8 vs null 27.3,run-order shuffle (200),1.0
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),pure LSH,pooled,0.05267456123623177,6.176321767270565e-05,eta2 0.107 vs null 0.054,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),pure LSH,pooled,0.005226480836236934,,3 of 574 segments,run-order shuffle (100 per segment),0.05
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),pure LSH,A,0.02877596567080947,0.0395355224609375,eta2 0.083 vs null 0.054,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),pure LSH,A,0.007142857142857143,,2 of 280 segments,run-order shuffle (100 per segment),0.05
+S2,Fixed point relocates across agenda stages (eta2 observed - run-shuffle),pure LSH,B,0.0765731568016541,0.0002899169921875,eta2 0.130 vs null 0.054,"run-order shuffle (200), Wilcoxon over meetings",0.0
+S2,Share of periodic 10-min segments (chance .05),pure LSH,B,0.003401360544217687,,1 of 294 segments,run-order shuffle (100 per segment),0.05
+S3,Events coincide with agenda onsets (+/-30 s),LSH-WD,pooled,1.4343967209352813,0.047619047619047616,observed 0.079 / surrogate 0.055,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),LSH-WD,pooled,1.6009475211533424,0.047619047619047616,observed 0.067 / surrogate 0.042,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,LSH-WD,pooled,1.435577930589754,0.047619047619047616,observed 0.964 / surrogate 0.671,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),LSH-WD,pooled,0.7809950259739209,0.047619047619047616,observed 0.373 / surrogate 0.478,surrogate events (20),1.0
+S3,Opening turn is a question,LSH-WD,pooled,0.8724720366124017,0.047619047619047616,observed 0.320 / surrogate 0.367,surrogate events (20),1.0
+S3,Events initiated by the facilitator,LSH-WD,pooled,1.0275715317845378,0.3333333333333333,observed 0.344 / surrogate 0.335,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,LSH-WD,pooled,1.0647879566984013,0.2857142857142857,observed 0.150 / surrogate 0.141,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),LSH-WD,pooled,1.139380818986199,0.047619047619047616,observed 0.323 / surrogate 0.284,surrogate events (20),1.0
+S3,Topic mixing at onset (z),LSH-WD,pooled,0.2681138024985872,0.047619047619047616,z observed +0.26 minus surrogate -0.00,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),LSH-WD,pooled,0.3015232815511176,0.047619047619047616,z observed +0.28 minus surrogate -0.02,surrogate events (20),0.0
+S3,Semantic shift at onset (z),LSH-WD,pooled,-0.06686117415385781,0.047619047619047616,z observed -0.07 minus surrogate -0.00,surrogate events (20),0.0
+S3,Events coincide with agenda onsets (+/-30 s),LSH-WD,A,1.103831385162069,0.3333333333333333,observed 0.061 / surrogate 0.055,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),LSH-WD,A,1.5699354510887222,0.047619047619047616,observed 0.065 / surrogate 0.042,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,LSH-WD,A,1.4490692796262874,0.047619047619047616,observed 0.937 / surrogate 0.647,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),LSH-WD,A,0.8021288468856093,0.047619047619047616,observed 0.415 / surrogate 0.517,surrogate events (20),1.0
+S3,Opening turn is a question,LSH-WD,A,0.9073102062380363,0.14285714285714285,observed 0.365 / surrogate 0.402,surrogate events (20),1.0
+S3,Events initiated by the facilitator,LSH-WD,A,1.1057034706395739,0.14285714285714285,observed 0.396 / surrogate 0.358,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,LSH-WD,A,1.000583512874325,0.47619047619047616,observed 0.104 / surrogate 0.104,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),LSH-WD,A,1.151493471810306,0.047619047619047616,observed 0.340 / surrogate 0.295,surrogate events (20),1.0
+S3,Topic mixing at onset (z),LSH-WD,A,0.3113391801654194,0.047619047619047616,z observed +0.31 minus surrogate -0.01,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),LSH-WD,A,0.33602445367193,0.047619047619047616,z observed +0.32 minus surrogate -0.02,surrogate events (20),0.0
+S3,Semantic shift at onset (z),LSH-WD,A,-0.0824950864723469,0.047619047619047616,z observed -0.09 minus surrogate -0.01,surrogate events (20),0.0
+S3,Events coincide with agenda onsets (+/-30 s),LSH-WD,B,1.7251837812871837,0.047619047619047616,observed 0.095 / surrogate 0.055,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),LSH-WD,B,1.6318128185719536,0.047619047619047616,observed 0.068 / surrogate 0.042,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,LSH-WD,B,1.4219953398670757,0.047619047619047616,observed 0.988 / surrogate 0.695,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),LSH-WD,B,0.7629321443964029,0.047619047619047616,observed 0.337 / surrogate 0.441,surrogate events (20),1.0
+S3,Opening turn is a question,LSH-WD,B,0.8393696474201539,0.09523809523809523,observed 0.284 / surrogate 0.338,surrogate events (20),1.0
+S3,Events initiated by the facilitator,LSH-WD,B,0.9646341725597727,0.38095238095238093,observed 0.305 / surrogate 0.316,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,LSH-WD,B,1.084212910714235,0.2857142857142857,observed 0.185 / surrogate 0.171,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),LSH-WD,B,1.1312458694395058,0.047619047619047616,observed 0.308 / surrogate 0.273,surrogate events (20),1.0
+S3,Topic mixing at onset (z),LSH-WD,B,0.2292567780943987,0.047619047619047616,z observed +0.23 minus surrogate -0.00,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),LSH-WD,B,0.270683122918824,0.047619047619047616,z observed +0.24 minus surrogate -0.03,surrogate events (20),0.0
+S3,Semantic shift at onset (z),LSH-WD,B,-0.05383200570233959,0.09523809523809523,z observed -0.05 minus surrogate +0.00,surrogate events (20),0.0
+S3,Events coincide with agenda onsets (+/-30 s),pure LSH,pooled,1.45583822470549,0.047619047619047616,observed 0.081 / surrogate 0.055,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),pure LSH,pooled,1.399692732991608,0.047619047619047616,observed 0.058 / surrogate 0.042,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,pure LSH,pooled,1.4343580238843454,0.047619047619047616,observed 0.947 / surrogate 0.660,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),pure LSH,pooled,0.8558661562737438,0.047619047619047616,observed 0.411 / surrogate 0.480,surrogate events (20),1.0
+S3,Opening turn is a question,pure LSH,pooled,1.0082619807820559,0.47619047619047616,observed 0.367 / surrogate 0.364,surrogate events (20),1.0
+S3,Events initiated by the facilitator,pure LSH,pooled,0.9249829637756866,0.14285714285714285,observed 0.310 / surrogate 0.335,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,pure LSH,pooled,1.2404291291095355,0.047619047619047616,observed 0.165 / surrogate 0.133,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),pure LSH,pooled,1.0264096357250123,0.3333333333333333,observed 0.335 / surrogate 0.326,surrogate events (20),1.0
+S3,Topic mixing at onset (z),pure LSH,pooled,0.22928714033317674,0.047619047619047616,z observed +0.21 minus surrogate -0.02,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),pure LSH,pooled,0.2370539828921436,0.047619047619047616,z observed +0.24 minus surrogate +0.00,surrogate events (20),0.0
+S3,Semantic shift at onset (z),pure LSH,pooled,-0.0752028398475021,0.047619047619047616,z observed -0.07 minus surrogate +0.00,surrogate events (20),0.0
+S3,Events coincide with agenda onsets (+/-30 s),pure LSH,A,1.2795188605465773,0.047619047619047616,observed 0.068 / surrogate 0.053,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),pure LSH,A,1.4804874253733473,0.047619047619047616,observed 0.061 / surrogate 0.041,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,pure LSH,A,1.4485792103149957,0.047619047619047616,observed 0.919 / surrogate 0.634,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),pure LSH,A,0.8743208950485722,0.047619047619047616,observed 0.455 / surrogate 0.521,surrogate events (20),1.0
+S3,Opening turn is a question,pure LSH,A,0.9599819080229208,0.38095238095238093,observed 0.392 / surrogate 0.408,surrogate events (20),1.0
+S3,Events initiated by the facilitator,pure LSH,A,0.9936500867331647,0.47619047619047616,observed 0.363 / surrogate 0.365,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,pure LSH,A,0.9349509631758751,0.23809523809523808,observed 0.092 / surrogate 0.098,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),pure LSH,A,0.9932944536939491,0.38095238095238093,observed 0.327 / surrogate 0.329,surrogate events (20),1.0
+S3,Topic mixing at onset (z),pure LSH,A,0.27224924352965413,0.047619047619047616,z observed +0.25 minus surrogate -0.02,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),pure LSH,A,0.23818653610746793,0.047619047619047616,z observed +0.25 minus surrogate +0.01,surrogate events (20),0.0
+S3,Semantic shift at onset (z),pure LSH,A,-0.10450396912414278,0.047619047619047616,z observed -0.12 minus surrogate -0.01,surrogate events (20),0.0
+S3,Events coincide with agenda onsets (+/-30 s),pure LSH,B,1.592030792983787,0.047619047619047616,observed 0.092 / surrogate 0.058,surrogate events (20),1.0
+S3,Events anticipate the next agenda stage (15-60 s before),pure LSH,B,1.3291122766268328,0.047619047619047616,observed 0.055 / surrogate 0.042,surrogate events (20),1.0
+S3,Member questions in the 45 s after onset,pure LSH,B,1.4190747051396864,0.047619047619047616,observed 0.971 / surrogate 0.685,surrogate events (20),1.0
+S3,Events coincide with extended floor turns (+/-30 s),pure LSH,B,0.8440633198418385,0.047619047619047616,observed 0.372 / surrogate 0.441,surrogate events (20),1.0
+S3,Opening turn is a question,pure LSH,B,1.060623530991071,0.14285714285714285,observed 0.348 / surrogate 0.328,surrogate events (20),1.0
+S3,Events initiated by the facilitator,pure LSH,B,0.8662831502491547,0.09523809523809523,observed 0.269 / surrogate 0.311,surrogate events (20),1.0
+S3,Events initiated by the least-talkative member,pure LSH,B,1.3775951348482935,0.047619047619047616,observed 0.222 / surrogate 0.161,surrogate events (20),1.0
+S3,Inter-event intervals of 30-75 s (event pairing),pure LSH,B,1.0582909934430802,0.23809523809523808,observed 0.341 / surrogate 0.322,surrogate events (20),1.0
+S3,Topic mixing at onset (z),pure LSH,B,0.19102116581223647,0.047619047619047616,z observed +0.17 minus surrogate -0.02,surrogate events (20),0.0
+S3,Return to earlier subjects at onset (z),pure LSH,B,0.2357285892618522,0.047619047619047616,z observed +0.23 minus surrogate -0.00,surrogate events (20),0.0
+S3,Semantic shift at onset (z),pure LSH,B,-0.05104514886928292,0.14285714285714285,z observed -0.04 minus surrogate +0.01,surrogate events (20),0.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),LSH-WD,pooled,0.8409365678817068,6.297760957934105e-07,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),LSH-WD,A,0.8771805100105149,0.008835467453060896,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),LSH-WD,B,0.8088137638792905,1.4848112177615893e-05,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",LSH-WD,pooled,1.435473656742595,0.0099095250479877,"review 4.15% vs IDS 2.71%, n = 32",Wilcoxon over meetings,0.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",LSH-WD,A,0.7182071067184262,0.274444580078125,"review 3.82% vs IDS 3.10%, n = 16",Wilcoxon over meetings,0.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",LSH-WD,B,2.152740206766764,0.01824951171875,"review 4.48% vs IDS 2.33%, n = 16",Wilcoxon over meetings,0.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),pure LSH,pooled,0.8323322895869432,4.710381518086214e-08,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),pure LSH,A,0.8284607269106238,8.673414802970893e-05,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,Centralized 5-min blocks have fewer events (rate ratio per SD),pure LSH,B,0.8427619174898126,0.00030802456803365706,rate ratio,"Poisson, meeting fixed effects",1.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",pure LSH,pooled,1.2023520450411183,0.011802620720118284,"review 4.03% vs IDS 2.82%, n = 32",Wilcoxon over meetings,0.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",pure LSH,A,0.34586237688373245,0.781951904296875,"review 3.42% vs IDS 3.07%, n = 16",Wilcoxon over meetings,0.0
+S3,"Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)",pure LSH,B,2.058841713198504,0.002685546875,"review 4.63% vs IDS 2.57%, n = 16",Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",LSH-WD,pooled,0.1407806563884673,7.672933861613274e-07,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",LSH-WD,pooled,0.016119442302597386,0.6362982825376093,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",LSH-WD,A,0.11420367723323945,0.004638671875,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",LSH-WD,A,-0.020250170775380855,0.963226318359375,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",LSH-WD,B,0.16735763554369515,0.000152587890625,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",LSH-WD,B,0.052489055380575626,0.3778228759765625,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",pure LSH,pooled,0.20872584857705126,3.4924596548080444e-10,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",pure LSH,pooled,0.13573918672591084,0.003394925268366933,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",pure LSH,A,0.2193639361612837,1.52587890625e-05,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",pure LSH,A,0.15610103792876903,0.02667236328125,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, all events (Kendall tau, event - baseline)",pure LSH,B,0.19808776099281883,3.0517578125e-05,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S3,"Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)",pure LSH,B,0.11537733552305265,0.056884765625,mean over meetings,matched baselines; Wilcoxon over meetings,0.0
+S4,Trend over weeks: Reorganization events per hour (Kendall tau),LSH-WD,A,0.0588235294117647,0.7764940676883935,Kendall tau with week,—,0.0
+S4,Trend over weeks: Reorganization events per hour (Kendall tau),LSH-WD,B,-0.1764705882352941,0.34884640290128766,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %MaxEnt (Kendall tau),LSH-WD,A,-0.08823529411764705,0.6553075802476113,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %MaxEnt (Kendall tau),LSH-WD,B,-0.16176470588235295,0.3927276123262421,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %DET (Kendall tau),LSH-WD,A,0.19117647058823525,0.30811454449876985,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %DET (Kendall tau),LSH-WD,B,0.14705882352941174,0.43968652710486045,Kendall tau with week,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,LSH-WD,pooled,-0.40147058823529413,0.028794241151769647,mean of the two teams,"order permutation within team (5,000), two-sided",0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,LSH-WD,A,-0.45294117647058824,0.07809874141672511,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,LSH-WD,B,-0.35000000000000003,0.18386882202619317,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,LSH-WD,pooled,-0.4426470588235294,0.01279744051189762,mean of the two teams,"order permutation within team (5,000), two-sided",0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,LSH-WD,A,-0.22058823529411767,0.4116664304979635,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,LSH-WD,B,-0.6647058823529411,0.004967385937481996,Spearman rho,—,0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Reorganization events per hour (step in SD),LSH-WD,pooled,-0.47099921432399594,0.47976011994003,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Mean %MaxEnt (step in SD),LSH-WD,pooled,-0.2914969217580881,0.6296851574212894,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Mean %DET (step in SD),LSH-WD,pooled,-0.041943170009424414,0.9400299850074962,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,"Midpoint step, global test over the three turn-taking measures (mean F)",LSH-WD,pooled,0.23324697235447234,0.8375812093953023,mean F,"residual permutation within team (2,000)",0.0
+S4,Trend over weeks: Reorganization events per hour (Kendall tau),pure LSH,A,-0.02941176470588235,0.9031966906069087,Kendall tau with week,—,0.0
+S4,Trend over weeks: Reorganization events per hour (Kendall tau),pure LSH,B,-0.13235294117647056,0.4896069682169023,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %MaxEnt (Kendall tau),pure LSH,A,-0.20588235294117643,0.27056053596407176,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %MaxEnt (Kendall tau),pure LSH,B,-0.3676470588235294,0.04217070212970702,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %DET (Kendall tau),pure LSH,A,0.2941176470588235,0.10886459480774507,Kendall tau with week,—,0.0
+S4,Trend over weeks: Mean %DET (Kendall tau),pure LSH,B,0.2941176470588235,0.10886459480774507,Kendall tau with week,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,pure LSH,pooled,-0.023529411764705875,0.8998200359928015,mean of the two teams,"order permutation within team (5,000), two-sided",0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,pure LSH,A,-0.08823529411764705,0.7452220943671326,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET,pure LSH,B,0.0411764705882353,0.8796536149318311,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,pure LSH,pooled,-0.26029411764705884,0.16036792641471706,mean of the two teams,"order permutation within team (5,000), two-sided",0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,pure LSH,A,-0.18529411764705883,0.4920570502059438,Spearman rho,—,0.0
+S4,Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt,pure LSH,B,-0.33529411764705885,0.20425458084551512,Spearman rho,—,0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Reorganization events per hour (step in SD),pure LSH,pooled,-0.03981256995558091,0.9535232383808095,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Mean %MaxEnt (step in SD),pure LSH,pooled,-0.35823323731567863,0.5487256371814093,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,Midpoint step after meeting 10 beyond the linear trend: Mean %DET (step in SD),pure LSH,pooled,0.29737336121418056,0.6211894052973513,step / SD of the measure,"residual permutation within team (2,000)",0.0
+S4,"Midpoint step, global test over the three turn-taking measures (mean F)",pure LSH,pooled,0.21674777068927295,0.863568215892054,mean F,"residual permutation within team (2,000)",0.0

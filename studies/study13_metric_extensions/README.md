@@ -39,6 +39,9 @@ Study 1). Events: the 913 RMSE events of Study 9 (`events_initiators.csv`). Shar
 | Content dynamics II | `content_dynamics2.py` | return to earlier subjects within a meeting; recurrence from earlier weeks (own team minus other team); diffusion of new vocabulary; lexical markers by event, floor state and agenda stage |
 | Moment atlas | `moment_atlas.py` | event features and a stratified, statistically defined sample of 90 moments for qualitative follow-up (times only) |
 | Surrogate-event null | `surrogate_events.py`, `event_null_battery.py` | 20 sets of events per meeting detected with the published rule on run-shuffled series; every event-anchored statistic and the multi-channel event signature compared with them |
+| Rhythm-matched null | `density_null/forma_density_null.py`, `forma_density_null_by_team.py`, `forma_signature_null.py`, `forma_rhythm_figdata.py` | event-anchored statistics and the content signature against pseudo-events at the same local turn rate (100 sets; 50 for the per-team signature); pooled, per team, and the data of Figures 3, 4 and S2 |
+| Pure-LSH replication | `lshpure_common.py`, `lshpure_surrogates.py`, `lshpure_replication.py`, `lshpure_csd.py`, `lshpure_table.py`, `lshpure_run.sh` | every headline statistic under the last-speaker-holds series, side by side with the main series (`results_lshpure/`) |
+| Midpoint transition | `midpoint_break.py` | step change at the calendar midpoint beyond a linear trend |
 | Language channels | `features_cache.py`, `channels.py`, `channels_crosscorr.py` | sentiment (pysentimiento Portuguese model), language style matching from function-word classes, lexical richness, on one 5-s grid with all other channels; moment-level cross-channel links |
 | Longitudinal, inter-meeting | `longitudinal_panel.py` | one row per meeting with every family of measures and Study 8 outcomes: trajectories, variance levels, team signature, convergence, lag-1 stability, cross-lagged links, cross-family network |
 | Persons, emotions, decisions | `emotion_cache.py`, `person_emotion_decision.py` | per-person trajectories; 28 GoEmotions categories (pysentimiento Portuguese model) by floor state, stage, week and around events against surrogate events; decision-moment lexicons (agreement, commitment, deadline) with convergent validity against Study 8 to-dos |
@@ -102,7 +105,7 @@ Study 1). Events: the 913 RMSE events of Study 9 (`events_initiators.csv`). Shar
   follows and less after the facilitator's long turns.
 - **Events are bursty and refractory.** Burstiness .071 vs −.036 under a uniform null (p = 6e-8); Allan
   factor below 1 at 30–60 s and above 1 at 10 min.
-- **Content mixes at events.** Lexical topic entropy is higher at events (residual d = +.35, 33/34
+- **Content mixes at events (withdrawn 2026-11-04: not beyond the rhythm-matched null, see below).** Lexical topic entropy is higher at events (residual d = +.35, 33/34
   meetings) and at topic boundaries (34/34), while lexical novelty relative to the previous 5 min is
   slightly *lower* (d = −.16). Reorganization recombines present content before new content appears.
   The numbers show that content changes; what changes is the question for the human-coded follow-up.
@@ -125,6 +128,12 @@ word counts and are secondary.
   floor uses more "a gente", hedges and contrast and less "você"; IDS uses more "você" and questions. New vocabulary
   comes disproportionately from members, and terms the facilitator introduces are adopted less (OR .31).
 
+- **Against rhythm-matched pseudo-events (current reading; supersedes the next bullet where they differ).** Surrogate events
+  fall where turns are sparse, so they inflate what happens around real events. Against turn onsets at the same local turn
+  rate, events anticipate the next agenda stage (1.43×, p = .04) and are followed by members' questions (1.21×, p = .02; Team A
+  1.26×, Team B 1.18×). Coincidence with stage onsets holds only in Team B (1.41×, p = .04). **Withdrawn:** the content
+  signature (topic mixing +.07, p = .08; return to earlier subjects +.01, p = .86), opening with a statement (the opening turn
+  is a question 1.13× as often, p = .02) and avoidance of extended floor turns (1.00×). `RESULTS.md` section 20.
 - **Against surrogate events** (events detected on run-shuffled series), events still coincide with agenda transitions
   (1.43×) and anticipate the next stage (1.60×), are followed by members' questions (1.44×), open with fewer questions
   (0.87×), avoid extended floor turns (0.78×), and carry a content signature (topic mixing and return to earlier
@@ -141,7 +150,8 @@ word counts and are secondary.
 - **Turn-taking and content move together.** Moment by moment, speaker switching goes with topic mixing (ρ = +.27)
   and return to earlier subjects (+.38), and %DET with less return (−.37), in 34/34 meetings.
 
-- **Stance-taking at reorganization (model- and lexicon-based, not human-validated).** Around events, approval and
+- **Stance-taking at reorganization (model- and lexicon-based, not human-validated; against the rhythm-matched null the emotion
+  signature is flat and only agreement remains, 1.32×, p = .04).** Around events, approval and
   disapproval rise and curiosity and confusion fall relative to surrogate events; explicit agreement ("fica combinado",
   "fechado") follows events 1.52× more often than it follows surrogate events. Commitments and deadlines occur when one
   speaker holds the floor (1.4×). The decision lexicons are a weak instrument (convergent validity with Study 8 to-dos
@@ -149,7 +159,9 @@ word counts and are secondary.
 
 ## Files not shipped
 `results/battery_windows.csv` (8 MB), `results/content_windows.csv` (4 MB) and
-`results/floor_cycle_T2_states.csv` and `results/channels_grid.csv` are regenerated by `battery.py`, `content.py` and `floor_cycle.py`. `content.py` reads transcript text locally; only numeric outputs are kept.
+`results/floor_cycle_T2_states.csv`, `results/channels_grid.csv` and `results/seqdyn_turns.csv` are regenerated by `battery.py`,
+`content.py`, `floor_cycle.py`, `channels.py` and `sequence_dynamics.py`. The rhythm-matched null and the pure-LSH replication read the
+last two and the withheld transcripts, so they cannot be re-run from this repository alone; their numeric outputs are included. `content.py` reads transcript text locally; only numeric outputs are kept.
 
 ## References
 Butts (2008); Costa, Goldberger & Peng (2002); Dakos et al. (2012); Goh & Barabási (2008); Gorman &

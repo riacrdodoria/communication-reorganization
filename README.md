@@ -43,6 +43,23 @@ and **how** it changes as a team matures (developmental consolidation).
 5. **Methodological rigour.** Dynamic claims in this area are easy to over-state; this work benchmarks
    every dynamic claim against null models and validates automated annotation against published practice.
 
+## Where to find the analyses of the current manuscript
+
+The current manuscript reports four studies about the *form* of reorganization (turn-taking only). They draw on the
+thirteen program studies below, whose numbering is different. All paths are relative to the repository root; `S13` stands
+for `studies/study13_metric_extensions`.
+
+| Manuscript | Question | Scripts | Results and figures |
+|---|---|---|---|
+| Study 1 | Can the team state be reconstructed from onset-only transcripts? | `studies/study1_lsh_validation/`; pure-LSH replication `S13/lshpure_*.py` | `studies/study1_lsh_validation/results/`, `S13/results_lshpure/table_S1.md`; Figure 1 `paper_figures/fig_reconstruction.png` |
+| Study 2 | Is reorganization temporally organized, and what kind of system is it? | `S13/runshuffle_study1.py`, `typology.py`, `system_within.py`, `system_cuts.py` | `S13/RESULTS.md` sections 1-2; Figure 2 `paper_figures/fig2_dynamics.png` |
+| Study 3 | Where do events fall, and what happens around them? | `S13/event_null_battery.py`, `S13/density_null/`, `floor_cycle.py`, `csd_tautology.py`, `cluster_tautology.py` | `S13/RESULTS.md` section 20, `S13/results/rhythm_*.csv`, `evnull_density_*.csv`; Figures 3-4 `paper_figures/fig3_agenda_floor.png`, `fig4_event_signature.png` |
+| Study 4 | What changes over the weeks? | `S13/longitudinal_panel.py`, `longitudinal_lag1_perm.py`, `midpoint_break.py` | `S13/RESULTS.md` section 18 and "Midpoint transition"; Figure 5 `paper_figures/fig_longitudinal.png` |
+| Supplement | Pure-LSH replication, method traps, exploratory signals | `S13/lshpure_*.py`, `S13/density_null/`, `S13/llm_topics_*`, `S13/person_emotion_decision.py` | `S13/results_lshpure/`; Figures S1-S3 `paper_figures/figS1_method_traps.png`, `fig_emotion_decision.png`, `figS3_llm_topics.png` |
+
+Where an earlier study folder and the manuscript disagree, the manuscript and the most recent entry of the corrections log
+(`METHODS.md` section 8) hold.
+
 ## 3. The thirteen studies (in order)
 
 | # | Folder | Question | Headline result |
@@ -59,10 +76,19 @@ and **how** it changes as a team matures (developmental consolidation).
 | 10 | [`studies/study10_early_warning`](studies/study10_early_warning) | Can reorganization be anticipated? | A feasibility probe (not a classifier): a real, mechanism-independent precursor exists (rising speaker-switching, shortening turns, fewer questions before events) but is only modestly discriminable event-by-event (AUC ≈ 0.66). The earlier "within-meeting budget" (first-half rate negatively predicting second half) was an artefact of the per-meeting event threshold: with an online threshold ρ = +.03 (n.s.), and a circular-shift null reproduces the negative value. "No detectable precursor" (72 %) equals the criterion's base rate on baseline windows (69 %). |
 | 11 | [`studies/study11_replication`](studies/study11_replication) | Does everything above replicate across the two teams? | Formalizes the corpus as an intensive longitudinal replication design. 26/27 headline statistics agree in direction; the decisive test — four entire multi-category profiles (taxonomy fingerprint, floor measures, review-vs-IDS contrast, border-vs-interior contrast) — correlate between teams at Spearman r = 0.84–0.98 (permutation p < .0001, 0/10,000). Of five longitudinal trends, only network centralization replicates (partially); the entropy trends are null in both teams after the corpus correction. Of the person-level statistics, the least-talkative-member lift replicates; initiator-rank stability and the facilitator's longitudinal share differ by team, both reflecting the facilitator's rising share in Team B's second half. |
 | 12 | [`studies/study12_socioemotional`](studies/study12_socioemotional) | Does reorganization have a socioemotional face? | Yes, and it is one-sided: agreement, positive affect, and solidarity rise sharply at reorganization events (BH-FDR q<.001, within an 8-category confirmatory family); no negative category survives FDR. The positive signal is a sharp spike coincident with the event itself (circular-shift null p<.02), not a before-the-fact lubricant or after-the-fact repair. Negative affect instead concentrates in the deliberative IDS stage, not at reorganization events. |
-| 13 | [`studies/study13_metric_extensions`](studies/study13_metric_extensions) | Which dynamical system is this, can events be anticipated, and which metrics are interchangeable? | Against a run-shuffle null that holds the turn-length mix fixed: meetings are System I (fixed point) at every cut, but the setpoint relocates with agenda stage and topic episode (eta² above null, p < .001); %DET variance rises before events (32/34 meetings, leakage-free); lexical topic mixing peaks at events; agenda, topic and reorganization boundaries coincide (1.5–1.6× chance) while blind entropy level shifts follow extended floor turns instead. Two earlier claims (the floor opening at events, routinization in both teams) were retracted after artifact checks. Corrects Study 2: excursion amplitude is not beyond the run-shuffle null, excursion frequency is. |
+| 13 | [`studies/study13_metric_extensions`](studies/study13_metric_extensions) | Which dynamical system is this, can events be anticipated, and which metrics are interchangeable? | Against a run-shuffle null that holds the turn-length mix fixed: meetings are System I (fixed point) at every cut, but the setpoint relocates with agenda stage and topic episode (eta² above null, p < .001); the rise of %DET variance before events is reproduced by events detected on shuffled series, so it is not a precursor; Against moments with the same local turn rate, events anticipate the next agenda stage (1.43×, p = .04) and draw members' questions (1.21×, p = .02, both teams), but carry no content signature; agenda, topic and reorganization boundaries coincide (1.5–1.6× chance) while blind entropy level shifts follow extended floor turns instead. Earlier claims withdrawn after stricter checks: early warning, the floor opening at events, routinization in both teams, recombination of content at events, events opening with a statement, events avoiding extended floor turns. Corrects Study 2: excursion amplitude is not beyond the run-shuffle null, excursion frequency is. |
 
 A reader can begin with Study 1 and proceed in order; each study folder has a self-contained `README.md`
 with rationale, methods, the exact analysis scripts, the result tables they produce, and references.
+
+### Corrections (2026-11-04)
+
+Surrogate events (the detection rule applied to run-shuffled series) fall where turns are sparse, whereas real events fall
+where turns are dense, so statistics *around* events looked inflated against them. A fifth null compares each real event
+with turn onsets at the same local turn rate (`studies/study13_metric_extensions/density_null/`). The anticipation of agenda
+stages and members' questions survive with smaller effects; three claims do not (recombination of content, events opening
+with a statement, events avoiding extended floor turns) and are withdrawn. A full replication of the headline statistics
+under pure Last-Speaker-Holds was added (`results_lshpure/`). Details in `METHODS.md` section 8.
 
 ### Corrections (2026-10-30)
 

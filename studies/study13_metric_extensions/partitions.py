@@ -1,6 +1,6 @@
 """How do the different temporal partitions of a meeting relate to each other?
 Six boundary sets per meeting:
-  agenda   - L10 / Pulso script stage onsets (quote-anchored annotation)
+  agenda   - L10 script stage onsets (quote-anchored annotation)
   topic    - topic-episode boundaries (episode_codes.csv)
   event    - reorganization events (RMSE > mean + 2.33 SD, 8-s clustering)
   level    - %MaxEnt level shifts (PELT change points, cp_anatomy_cps.csv)

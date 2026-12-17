@@ -9,6 +9,7 @@
   outcome (OLS with linear + quadratic term).
 n is small (29-34) -> report effect sizes + 95% CI throughout; treat p/q as secondary.
 """
+import os
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 from statsmodels.stats.multitest import multipletests
@@ -17,7 +18,7 @@ import statsmodels.formula.api as smf
 import warnings
 warnings.filterwarnings("ignore")
 
-BASE = "/Users/ricardodoria/lsh-work/study8_outcomes"
+BASE = os.path.expanduser("~/lsh-work/study8_outcomes")
 O = pd.read_csv(f"{BASE}/data/outcomes_per_meeting.csv")
 P = pd.read_csv(f"{BASE}/data/predictors_per_meeting.csv")
 D = O.merge(P.drop(columns=["team", "week", "date"]), on="mid", how="inner")

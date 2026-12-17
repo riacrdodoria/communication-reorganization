@@ -1,0 +1,5 @@
+Pure LSH. Events re-detected: 981; surrogate series yield 30.5 events per meeting vs 28.9 observed
+Rise of %DET variance before events (Kendall tau, event minus baseline; meeting means):
+  all events                                       observed +0.210 (>0 in 32/34, p=8.1e-10) | surrogate events +0.236 (p vs 0 1.2e-10) | observed minus surrogate -0.025 (p=2.6e-01)
+  isolated events (no event in the previous 4 min) observed +0.128 (>0 in 24/34, p=6.5e-03) | surrogate events +0.118 (p vs 0 2.5e-06) | observed minus surrogate +0.011 (p=8.8e-01)
+  isolated events per meeting: 6.9

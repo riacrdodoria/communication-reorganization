@@ -1,0 +1,152 @@
+HEADLINE STATISTICS UNDER THE TWO SUBSTRATES (LSH-WD = manuscript; pure LSH = last speaker holds until the next onset)
+value (p) for pooled | Team A | Team B; 'same' = same direction relative to the reference value in every scope available in both substrates
+
+[S2] Sarle bimodality coefficient of pooled %MaxEnt (< .555 = unimodal)
+    LSH-WD   pooled +0.415 | A +0.388 | B +0.441   [BC; threshold .555]
+    pure LSH pooled +0.462 | A +0.442 | B +0.482   [BC; threshold .555]
+    same direction: yes
+
+[S2] Excursion size (SD of pre-to-post entropy change) / run-order shuffle
+    LSH-WD   pooled +1.180 (p=0.134) | A +1.194 (p=0.149) | B +1.224 (p=0.230)   [observed 14.8 vs null 12.6 [8.8, 16.3]; run-order shuffle (200)]
+    pure LSH pooled +1.002 (p=0.517) | A +1.063 (p=0.353) | B +0.762 (p=0.673)   [observed 20.0 vs null 20.0 [13.5, 26.2]; run-order shuffle (200)]
+    same direction: NO
+
+[S2] Excursion frequency / run-order shuffle
+    LSH-WD   pooled +1.885 (p=0.005) | A +1.906 (p=0.005) | B +1.841 (p=0.010)   [observed 49 vs null 26.0 [18, 35]; run-order shuffle (200)]
+    pure LSH pooled +2.936 (p=0.005) | A +2.627 (p=0.005) | B +4.373 (p=0.005)   [observed 57 vs null 19.4 [11, 27]; run-order shuffle (200)]
+    same direction: yes
+
+[S2] SD of the entropy series / run-order shuffle (regulation between excursions)
+    LSH-WD   pooled +0.954 (p=0.005) | A +0.939 (p=0.005) | B +0.968 (p=0.005)   [observed 17.4 vs null 18.3; run-order shuffle (200)]
+    pure LSH pooled +0.892 (p=0.005) | A +0.877 (p=0.005) | B +0.907 (p=0.005)   [observed 24.7 vs null 27.6; run-order shuffle (200)]
+    same direction: yes
+
+[S2] Fixed point relocates across agenda stages (eta2 observed - run-shuffle)
+    LSH-WD   pooled +0.044 (p=0.000) | A +0.032 (p=0.015) | B +0.056 (p=0.015)   [eta2 0.097 vs null 0.053; run-order shuffle (200), Wilcoxon over meetings]
+    pure LSH pooled +0.053 (p=0.000) | A +0.029 (p=0.040) | B +0.077 (p=0.000)   [eta2 0.107 vs null 0.054; run-order shuffle (200), Wilcoxon over meetings]
+    same direction: yes
+
+[S2] Share of periodic 10-min segments (chance .05)
+    LSH-WD   pooled +0.026 | A +0.018 | B +0.034   [15 of 574 segments; run-order shuffle (100 per segment)]
+    pure LSH pooled +0.005 | A +0.007 | B +0.003   [3 of 574 segments; run-order shuffle (100 per segment)]
+    same direction: yes
+
+[S3] Events coincide with agenda onsets (+/-30 s)
+    LSH-WD   pooled +1.434 (p=0.048) | A +1.104 (p=0.333) | B +1.725 (p=0.048)   [observed 0.079 / surrogate 0.055; surrogate events (20)]
+    pure LSH pooled +1.456 (p=0.048) | A +1.280 (p=0.048) | B +1.592 (p=0.048)   [observed 0.081 / surrogate 0.055; surrogate events (20)]
+    same direction: yes
+
+[S3] Events anticipate the next agenda stage (15-60 s before)
+    LSH-WD   pooled +1.601 (p=0.048) | A +1.570 (p=0.048) | B +1.632 (p=0.048)   [observed 0.067 / surrogate 0.042; surrogate events (20)]
+    pure LSH pooled +1.400 (p=0.048) | A +1.480 (p=0.048) | B +1.329 (p=0.048)   [observed 0.058 / surrogate 0.042; surrogate events (20)]
+    same direction: yes
+
+[S3] Member questions in the 45 s after onset
+    LSH-WD   pooled +1.436 (p=0.048) | A +1.449 (p=0.048) | B +1.422 (p=0.048)   [observed 0.964 / surrogate 0.671; surrogate events (20)]
+    pure LSH pooled +1.434 (p=0.048) | A +1.449 (p=0.048) | B +1.419 (p=0.048)   [observed 0.947 / surrogate 0.660; surrogate events (20)]
+    same direction: yes
+
+[S3] Events coincide with extended floor turns (+/-30 s)
+    LSH-WD   pooled +0.781 (p=0.048) | A +0.802 (p=0.048) | B +0.763 (p=0.048)   [observed 0.373 / surrogate 0.478; surrogate events (20)]
+    pure LSH pooled +0.856 (p=0.048) | A +0.874 (p=0.048) | B +0.844 (p=0.048)   [observed 0.411 / surrogate 0.480; surrogate events (20)]
+    same direction: yes
+
+[S3] Opening turn is a question
+    LSH-WD   pooled +0.872 (p=0.048) | A +0.907 (p=0.143) | B +0.839 (p=0.095)   [observed 0.320 / surrogate 0.367; surrogate events (20)]
+    pure LSH pooled +1.008 (p=0.476) | A +0.960 (p=0.381) | B +1.061 (p=0.143)   [observed 0.367 / surrogate 0.364; surrogate events (20)]
+    same direction: NO
+
+[S3] Events initiated by the facilitator
+    LSH-WD   pooled +1.028 (p=0.333) | A +1.106 (p=0.143) | B +0.965 (p=0.381)   [observed 0.344 / surrogate 0.335; surrogate events (20)]
+    pure LSH pooled +0.925 (p=0.143) | A +0.994 (p=0.476) | B +0.866 (p=0.095)   [observed 0.310 / surrogate 0.335; surrogate events (20)]
+    same direction: NO
+
+[S3] Events initiated by the least-talkative member
+    LSH-WD   pooled +1.065 (p=0.286) | A +1.001 (p=0.476) | B +1.084 (p=0.286)   [observed 0.150 / surrogate 0.141; surrogate events (20)]
+    pure LSH pooled +1.240 (p=0.048) | A +0.935 (p=0.238) | B +1.378 (p=0.048)   [observed 0.165 / surrogate 0.133; surrogate events (20)]
+    same direction: NO
+
+[S3] Inter-event intervals of 30-75 s (event pairing)
+    LSH-WD   pooled +1.139 (p=0.048) | A +1.151 (p=0.048) | B +1.131 (p=0.048)   [observed 0.323 / surrogate 0.284; surrogate events (20)]
+    pure LSH pooled +1.026 (p=0.333) | A +0.993 (p=0.381) | B +1.058 (p=0.238)   [observed 0.335 / surrogate 0.326; surrogate events (20)]
+    same direction: NO
+
+[S3] Topic mixing at onset (z)
+    LSH-WD   pooled +0.268 (p=0.048) | A +0.311 (p=0.048) | B +0.229 (p=0.048)   [z observed +0.26 minus surrogate -0.00; surrogate events (20)]
+    pure LSH pooled +0.229 (p=0.048) | A +0.272 (p=0.048) | B +0.191 (p=0.048)   [z observed +0.21 minus surrogate -0.02; surrogate events (20)]
+    same direction: yes
+
+[S3] Return to earlier subjects at onset (z)
+    LSH-WD   pooled +0.302 (p=0.048) | A +0.336 (p=0.048) | B +0.271 (p=0.048)   [z observed +0.28 minus surrogate -0.02; surrogate events (20)]
+    pure LSH pooled +0.237 (p=0.048) | A +0.238 (p=0.048) | B +0.236 (p=0.048)   [z observed +0.24 minus surrogate +0.00; surrogate events (20)]
+    same direction: yes
+
+[S3] Semantic shift at onset (z)
+    LSH-WD   pooled -0.067 (p=0.048) | A -0.082 (p=0.048) | B -0.054 (p=0.095)   [z observed -0.07 minus surrogate -0.00; surrogate events (20)]
+    pure LSH pooled -0.075 (p=0.048) | A -0.105 (p=0.048) | B -0.051 (p=0.143)   [z observed -0.07 minus surrogate +0.00; surrogate events (20)]
+    same direction: yes
+
+[S3] Centralized 5-min blocks have fewer events (rate ratio per SD)
+    LSH-WD   pooled +0.841 (p=0.000) | A +0.877 (p=0.009) | B +0.809 (p=0.000)   [rate ratio; Poisson, meeting fixed effects]
+    pure LSH pooled +0.832 (p=0.000) | A +0.828 (p=0.000) | B +0.843 (p=0.000)   [rate ratio; Poisson, meeting fixed effects]
+    same direction: yes
+
+[S3] Review stages spend more time above the reorganization threshold than IDS (% of stage time, difference)
+    LSH-WD   pooled +1.435 (p=0.010) | A +0.718 (p=0.274) | B +2.153 (p=0.018)   [review 4.15% vs IDS 2.71%, n = 32; Wilcoxon over meetings]
+    pure LSH pooled +1.202 (p=0.012) | A +0.346 (p=0.782) | B +2.059 (p=0.003)   [review 4.03% vs IDS 2.82%, n = 32; Wilcoxon over meetings]
+    same direction: yes
+
+[S3] Rise of %DET variance before onset, all events (Kendall tau, event - baseline)
+    LSH-WD   pooled +0.141 (p=0.000) | A +0.114 (p=0.005) | B +0.167 (p=0.000)   [mean over meetings; matched baselines; Wilcoxon over meetings]
+    pure LSH pooled +0.209 (p=0.000) | A +0.219 (p=0.000) | B +0.198 (p=0.000)   [mean over meetings; matched baselines; Wilcoxon over meetings]
+    same direction: yes
+
+[S3] Rise of %DET variance before onset, isolated events, none in the previous 4 min (Kendall tau, event - baseline)
+    LSH-WD   pooled +0.016 (p=0.636) | A -0.020 (p=0.963) | B +0.052 (p=0.378)   [mean over meetings; matched baselines; Wilcoxon over meetings]
+    pure LSH pooled +0.136 (p=0.003) | A +0.156 (p=0.027) | B +0.115 (p=0.057)   [mean over meetings; matched baselines; Wilcoxon over meetings]
+    same direction: NO
+
+[S4] Trend over weeks: Reorganization events per hour (Kendall tau)
+    LSH-WD   A +0.059 (p=0.776) | B -0.176 (p=0.349)   [Kendall tau with week; —]
+    pure LSH A -0.029 (p=0.903) | B -0.132 (p=0.490)   [Kendall tau with week; —]
+    same direction: NO
+
+[S4] Trend over weeks: Mean %MaxEnt (Kendall tau)
+    LSH-WD   A -0.088 (p=0.655) | B -0.162 (p=0.393)   [Kendall tau with week; —]
+    pure LSH A -0.206 (p=0.271) | B -0.368 (p=0.042)   [Kendall tau with week; —]
+    same direction: yes
+
+[S4] Trend over weeks: Mean %DET (Kendall tau)
+    LSH-WD   A +0.191 (p=0.308) | B +0.147 (p=0.440)   [Kendall tau with week; —]
+    pure LSH A +0.294 (p=0.109) | B +0.294 (p=0.109)   [Kendall tau with week; —]
+    same direction: yes
+
+[S4] Consecutive meetings alternate: lag-1 Spearman rho of Mean %DET
+    LSH-WD   pooled -0.401 (p=0.029) | A -0.453 (p=0.078) | B -0.350 (p=0.184)   [mean of the two teams; order permutation within team (5,000), two-sided]
+    pure LSH pooled -0.024 (p=0.900) | A -0.088 (p=0.745) | B +0.041 (p=0.880)   [mean of the two teams; order permutation within team (5,000), two-sided]
+    same direction: NO
+
+[S4] Consecutive meetings alternate: lag-1 Spearman rho of Mean %MaxEnt
+    LSH-WD   pooled -0.443 (p=0.013) | A -0.221 (p=0.412) | B -0.665 (p=0.005)   [mean of the two teams; order permutation within team (5,000), two-sided]
+    pure LSH pooled -0.260 (p=0.160) | A -0.185 (p=0.492) | B -0.335 (p=0.204)   [mean of the two teams; order permutation within team (5,000), two-sided]
+    same direction: yes
+
+[S4] Midpoint step after meeting 10 beyond the linear trend: Reorganization events per hour (step in SD)
+    LSH-WD   pooled -0.471 (p=0.480)   [step / SD of the measure; residual permutation within team (2,000)]
+    pure LSH pooled -0.040 (p=0.954)   [step / SD of the measure; residual permutation within team (2,000)]
+    same direction: yes
+
+[S4] Midpoint step after meeting 10 beyond the linear trend: Mean %MaxEnt (step in SD)
+    LSH-WD   pooled -0.291 (p=0.630)   [step / SD of the measure; residual permutation within team (2,000)]
+    pure LSH pooled -0.358 (p=0.549)   [step / SD of the measure; residual permutation within team (2,000)]
+    same direction: yes
+
+[S4] Midpoint step after meeting 10 beyond the linear trend: Mean %DET (step in SD)
+    LSH-WD   pooled -0.042 (p=0.940)   [step / SD of the measure; residual permutation within team (2,000)]
+    pure LSH pooled +0.297 (p=0.621)   [step / SD of the measure; residual permutation within team (2,000)]
+    same direction: NO
+
+[S4] Midpoint step, global test over the three turn-taking measures (mean F)
+    LSH-WD   pooled +0.233 (p=0.838)   [mean F; residual permutation within team (2,000)]
+    pure LSH pooled +0.217 (p=0.864)   [mean F; residual permutation within team (2,000)]
+    same direction: yes

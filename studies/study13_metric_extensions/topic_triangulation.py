@@ -8,7 +8,7 @@ boundaries = depth peaks above mean + 0.5 SD, >= 60 s apart; the number of bound
   NETG  semantic-network change: weighted Jaccard between the lemma co-occurrence networks (nodes + within-utterance
         edges) of the block before and the block after
   TILE  the original utterance-count TextTiling boundaries (gen_fine_episodes.py; TF-IDF, no lemmas or stopwords)
-  AGENDA Pulso / L10 stage onsets (annotation, not lexical)
+  AGENDA L10 stage onsets (annotation, not lexical)
 Control (text-shuffle null): utterance texts permuted within each meeting inside word-count quintiles, keeping every
 onset, speaker and length; all lexical segmentations recomputed (20 shuffles). A segmentation property that survives
 the text shuffle is produced by turn-taking, not by meaning.

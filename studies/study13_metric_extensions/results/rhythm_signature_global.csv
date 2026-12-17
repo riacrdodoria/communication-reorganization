@@ -1,0 +1,4 @@
+scope,max_abs_z,channel,lag,p_global
+pooled,3.07,ret_res,100,0.109
+A,2.46,ret_res,40,0.604
+B,2.78,ret_res,120,0.287

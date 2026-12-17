@@ -19,7 +19,7 @@ def runsig(seed):
 if __name__ == "__main__":
     with Pool(8) as p:
         res = list(p.imap_unordered(run, [(k, s) for k in (0, 1) for s in range(K2)]))
-        sigr = list(p.imap_unordered(runsig, range(50)))
+        sigr = list(p.imap_unordered(runsig, range(100)))
     obs = {t: stats_for(sub(real, t)) for t in "AB"}
     sur = {t: [stats_for({m: SUR20[m][k] for m in TEAMS[t]}) for k in range(20)] for t in "AB"}
     p2 = lambda o, v: round(min(1, 2 * min(np.sum(v >= o) + 1, np.sum(v <= o) + 1) / (len(v) + 1)), 3)
@@ -35,7 +35,7 @@ if __name__ == "__main__":
     rows = []
     for t in "AB":
         so = signature(sub(real, t)); ss = [signature({m: SUR20[m][k] for m in TEAMS[t]}) for k in range(20)]
-        for c in ["topic_entropy_res", "ret_res"]:
+        for c in ["topic_entropy_res", "ret_res", "sem_shift"]:
             for lg in (0, 30):
                 j = list(LAGS).index(lg); o = so[c][j]; r = np.array([s[t][c][j] for s in sigr]); u = np.array([s[c][j] for s in ss])
                 rows.append(dict(team=t, channel=c, lag=lg, minus_sur=round(o - u.mean(), 3), minus_rhythm=round(o - r.mean(), 3), p_rhythm=p2(o, r)))

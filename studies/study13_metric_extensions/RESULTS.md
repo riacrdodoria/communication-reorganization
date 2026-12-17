@@ -616,10 +616,19 @@ Why the surrogate null is not enough: share of anchors with a real event within 
 | turn-onset pseudo-event | 0.382 | 1.44 |
 | rhythm-matched pseudo-event | 0.416 | 1.57 |
 
-Content signature, real minus null in within-meeting z. With 50 sets (`evnull_density_signature.csv`): topic mixing +.07 at onset
-(p = .08) and +.08 at 30 s (p = .04), return to earlier subjects +.01 (p = .86), semantic shift +.05 (p = .12). With 100 sets
-(`rhythm_signature.csv`, the data of Figure 4B) the differences are the same and p = .06, .02, .79 and .10. The small pooled
-excess of topic mixing after onset is not significant in either team alone (`evnull_density_signature_by_team.csv`). Decision lexicons in the 60 s after events, over the
+Content signature, real minus null in within-meeting z, 100 sets (`evnull_density_signature*.csv`, `rhythm_signature_by_scope.csv`):
+
+| Channel | Onset, pooled (p) | Team A (p) | Team B (p) | +30 s, pooled (p) | Team A (p) | Team B (p) |
+|---|---|---|---|---|---|---|
+| Topic mixing | +.07 (.06) | +.08 (.08) | +.06 (.22) | +.08 (.02) | +.06 (.22) | +.09 (.06) |
+| Return to earlier subjects | +.01 (.79) | +.05 (.40) | -.03 (.55) | +.03 (.32) | +.07 (.12) | -.01 (.83) |
+| Semantic shift | +.06 (.10) | +.02 (.71) | +.09 (.02) | +.01 (.89) | +.01 (.81) | +.01 (.81) |
+
+Single channel-lag p values are uncorrected. The global test (`forma_signature_global.py`: maximum |z| over four content channels
+x 25 lags, `rhythm_signature_global.csv`) gives p = .11 pooled, .60 in Team A and .29 in Team B, and no channel leaves the null
+band at the same lag in both teams. (Until 2026-12-17 the per-team values used 50 sets; the differences are the same.)
+
+Decision lexicons in the 60 s after events, over the
 rhythm-matched null: agreement 1.32 (p = 0.04); commitment 1.06 (p = 0.73); deadline 1.03 (p = 0.77).
 
 ## 21. Replication under pure Last-Speaker-Holds (2026-11-03; `lshpure_*.py`)

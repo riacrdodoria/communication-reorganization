@@ -190,3 +190,6 @@ only as a bound.
 - **2026-11-04 (pure-LSH replication).** Every headline statistic was recomputed under pure Last-Speaker-Holds (981 events
   against 913; Study 13, `lshpure_*.py`, `results_lshpure/table_S1.md`). The main exception is the alternation of %DET between
   consecutive meetings, which is absent under pure LSH (lag-1 rho -.02 against -.40).
+- **2026-12-17 (content signature).** All content-signature comparisons now use 100 rhythm-matched sets (per-team values had used
+  50), and a global max-statistic test over four content channels and 25 lags was added (Study 13, `forma_signature_global.py`):
+  p = .11 pooled, .60 in Team A, .29 in Team B. Conclusions unchanged.

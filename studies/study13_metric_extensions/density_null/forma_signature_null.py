@@ -7,7 +7,7 @@ exec(compile(pre, "battery", "exec")); exec(compile(sig, "sig", "exec"))
 exec(compile(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "forma_density_null.py")).read().split("def run(a)")[0].split('exec(compile(src, "battery", "exec"))')[1], "dn", "exec"))
 import json
 SUR20 = json.load(open(f"{CM.RES}/surrogate_events.json"))
-so = signature(real); N = 50
+so = signature(real); N = 100
 sr = [signature(make(1, s)) for s in range(N)]; ss = [signature({m: SUR20[m][k] for m in MIDS}) for k in range(20)]
 rows = []
 for c in ["novelty_res", "topic_entropy_res", "sem_shift", "ret_res", "sentiment", "collective", "question", "lsm_res", "ttr_res"]:
